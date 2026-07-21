@@ -1,0 +1,243 @@
+dataset,sheet,original_name,standard_name,pillar,selected,datatype
+Census_Population,Sheet1,"A-1 NUMBER OF VILLAGES, TOWNS, HOUSEHOLDS, POPULATION AND AREA",,,False,object
+Census_Population,Sheet1,Unnamed: 1,,,False,object
+Census_Population,Sheet1,Unnamed: 2,,,False,object
+Census_Population,Sheet1,Unnamed: 3,,,False,object
+Census_Population,Sheet1,Unnamed: 4,,,False,object
+Census_Population,Sheet1,Unnamed: 5,,,False,object
+Census_Population,Sheet1,Unnamed: 6,,,False,object
+Census_Population,Sheet1,Unnamed: 7,,,False,object
+Census_Population,Sheet1,Unnamed: 8,,,False,object
+Census_Population,Sheet1,Unnamed: 9,,,False,object
+Census_Population,Sheet1,Unnamed: 10,,,False,object
+Census_Population,Sheet1,Unnamed: 11,,,False,object
+Census_Population,Sheet1,Unnamed: 12,,,False,object
+Census_Population,Sheet1,Unnamed: 13,,,False,object
+Census_Population,Sheet1,Unnamed: 14,,,False,object
+NAS_2011_12,Quaterly GDP Rate(%)Base2011-12,Year,,,False,object
+NAS_2011_12,Quaterly GDP Rate(%)Base2011-12,Real GDP Growth Rate (Constant Prices),,,False,float64
+NAS_2011_12,Quaterly GDP Rate(%)Base2011-12,GDP Growth Rate (Current Prices),,,False,float64
+NAS_2011_12,GVA by DifferentEconomic Sector,Year,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Agriculture Sector,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Industry Sector,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Service Sector,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Agriculture Sector.1,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Industry Sector.1,,,False,object
+NAS_2011_12,GVA by DifferentEconomic Sector,Service Sector.1,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 0,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 1,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 2,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 3,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 4,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 5,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 6,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 7,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 8,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 9,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 10,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 11,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 12,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 13,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 14,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 15,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 16,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 17,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 18,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 19,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 20,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 21,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 22,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 23,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 24,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 25,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 26,,,False,object
+NAS_2011_12,GSDP Base Year 2011-12,Unnamed: 27,,,False,object
+NAS_2011_12,Annual GDP Estiments(RsCr.)&Grw,Year,,,False,object
+NAS_2011_12,Annual GDP Estiments(RsCr.)&Grw,Prices at,,,False,object
+NAS_2011_12,Annual GDP Estiments(RsCr.)&Grw,Annual Estimates of GDP (in Rs. Crore),,,False,float64
+NAS_2011_12,Annual GDP Estiments(RsCr.)&Grw,Growth Rate (%),,,False,float64
+NAS_2022_23,Quaterly GDP Rate(%)Base2011-12,Year,,,False,object
+NAS_2022_23,Quaterly GDP Rate(%)Base2011-12,GDP Growth Rate (Constant Prices),,,False,float64
+NAS_2022_23,Quaterly GDP Rate(%)Base2011-12,GDP Growth Rate (Current Prices),,,False,float64
+NAS_2022_23,GVA by DifferentEconomic Sector,Year,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Primary Sector,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Secondary Sector,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Tertiary Sector,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Primary Sector.1,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Secondary Sector.1,,,False,object
+NAS_2022_23,GVA by DifferentEconomic Sector,Tertiary Sector.1,,,False,object
+NAS_2022_23,Annual GDP Estiments(RsCr.)&Grw,Year,,,False,object
+NAS_2022_23,Annual GDP Estiments(RsCr.)&Grw,Prices at,,,False,object
+NAS_2022_23,Annual GDP Estiments(RsCr.)&Grw,Annual Estimates of GDP (in Rs. Crore),,,False,float64
+NAS_2022_23,Annual GDP Estiments(RsCr.)&Grw,Growth Rate (%),,,False,float64
+NFHS5_District_Data,Sheet1,District Names,,,False,object
+NFHS5_District_Data,Sheet1,State/UT,,,False,object
+NFHS5_District_Data,Sheet1,Number of Households surveyed,,,False,int64
+NFHS5_District_Data,Sheet1,Number of Women age 15-49 years interviewed,,,False,int64
+NFHS5_District_Data,Sheet1,Number of Men age 15-54 years interviewed,,,False,int64
+NFHS5_District_Data,Sheet1,Female population age 6 years and above who ever attended school (%),,,False,float64
+NFHS5_District_Data,Sheet1,Population below age 15 years (%),,,False,float64
+NFHS5_District_Data,Sheet1," Sex ratio of the total population (females per 1,000 males)",,,False,float64
+NFHS5_District_Data,Sheet1,"Sex ratio at birth for children born in the last five years (females per 1,000 males)",,,False,float64
+NFHS5_District_Data,Sheet1,Children under age 5 years whose birth was registered with the civil authority (%),,,False,float64
+NFHS5_District_Data,Sheet1,Deaths in the last 3 years registered with the civil authority (%),,,False,object
+NFHS5_District_Data,Sheet1,Population living in households with electricity (%),,,False,float64
+NFHS5_District_Data,Sheet1,Population living in households with an improved drinking-water source1 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Population living in households that use an improved sanitation facility2 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Households using clean fuel for cooking3 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Households using iodized salt (%),,,False,float64
+NFHS5_District_Data,Sheet1,Households with any usual member covered under a health insurance/financing scheme (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),,,False,object
+NFHS5_District_Data,Sheet1,Women (age 15-49) who are literate4 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 15-49)  with 10 or more years of schooling (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 20-24 years married before age 18 years (%),,,False,float64
+NFHS5_District_Data,Sheet1,Births in the 5 years preceding the survey that are third or higher order (%),,,False,object
+NFHS5_District_Data,Sheet1,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15-24 years who use hygienic methods of protection during their menstrual period5 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Any method6 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Any modern method6 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Female sterilization (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Male sterilization (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Pill (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Condom (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Injectables (%),,,False,float64
+NFHS5_District_Data,Sheet1,Total Unmet need for Family Planning (Currently Married Women Age 15-49  years)7 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Unmet need for spacing (Currently Married Women Age 15-49  years)7 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Health worker ever talked to female non-users about family planning (%),,,False,float64
+NFHS5_District_Data,Sheet1,Current users ever told about side effects of current method of family planning8 (%),,,False,object
+NFHS5_District_Data,Sheet1,Mothers who had an antenatal check-up in the first trimester  (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Mothers who had at least 4 antenatal care visits  (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Mothers whose last birth was protected against neonatal tetanus (for last birth in the 5 years before the survey)9 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Mothers who consumed iron folic acid for 100 days or more when they were pregnant (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Mothers who consumed iron folic acid for 180 days or more when they were pregnant (for last birth in the 5 years before the survey} (%),,,False,float64
+NFHS5_District_Data,Sheet1,Registered pregnancies for which the mother received a Mother and Child Protection (MCP) card (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Average out-of-pocket expenditure per delivery in a public health facility (for last birth in the 5 years before the survey) (Rs.),,,False,object
+NFHS5_District_Data,Sheet1,Children born at home who were taken to a health facility for a check-up within 24 hours of birth (for last birth in the 5 years before the survey} (%),,,False,object
+NFHS5_District_Data,Sheet1,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Institutional births (in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Institutional births in public facility (in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Home births that were conducted by skilled health personnel  (in the 5 years before the survey)10 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Births attended by skilled health personnel (in the 5 years before the survey)10 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Births delivered by caesarean section (in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Births in a private health facility that were delivered by caesarean section (in the 5 years before the survey) (%),,,False,object
+NFHS5_District_Data,Sheet1,Births in a public health facility that were delivered by caesarean section (in the 5 years before the survey) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children age 12-23 months fully vaccinated based on information from either vaccination card or mother's recall11 (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months fully vaccinated based on information from vaccination card only12 (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received BCG (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received 3 doses of polio vaccine13 (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received 3 doses of penta or DPT vaccine (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received the first dose of measles-containing vaccine (MCV) (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 24-35 months who have received a second dose of measles-containing vaccine (MCV) (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 9-35 months who received a vitamin A dose in the last 6 months (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who received most of their vaccinations in a public health facility (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 12-23 months who received most of their vaccinations in a private health facility (%),,,False,object
+NFHS5_District_Data,Sheet1,Prevalence of diarrhoea in the 2 weeks preceding the survey (Children under age 5 years) (%) ,,,False,float64
+NFHS5_District_Data,Sheet1,Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration salts (ORS) (Children under age 5 years) (%) ,,,False,object
+NFHS5_District_Data,Sheet1,Children with diarrhoea in the 2 weeks preceding the survey who received zinc (Children under age 5 years) (%) ,,,False,object
+NFHS5_District_Data,Sheet1,Children swith diarrhoea in the 2 weeks preceding the survey taken to a health facility or health provider (Children under age 5 years) (%) ,,,False,object
+NFHS5_District_Data,Sheet1,Children Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (Children under age 5 years) (%) ,,,False,float64
+NFHS5_District_Data,Sheet1,Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health facility or health provider (Children under age 5 years) (%)  ,,,False,object
+NFHS5_District_Data,Sheet1,Children under age 3 years breastfed within one hour of birth15 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children under age 6 months exclusively breastfed16 (%),,,False,object
+NFHS5_District_Data,Sheet1,Children age 6-8 months receiving solid or semi-solid food and breastmilk16 (%),,,False,object
+NFHS5_District_Data,Sheet1,"Breastfeeding children age 6-23 months receiving an adequate diet16, 17  (%)",,,False,object
+NFHS5_District_Data,Sheet1,"Non-breastfeeding children age 6-23 months receiving an adequate diet16, 17 (%)",,,False,object
+NFHS5_District_Data,Sheet1,"Total children age 6-23 months receiving an adequate diet16, 17  (%)",,,False,object
+NFHS5_District_Data,Sheet1,Children under 5 years who are stunted (height-for-age)18 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children under 5 years who are wasted (weight-for-height)18 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children under 5 years who are severely wasted (weight-for-height)19 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children under 5 years who are underweight (weight-for-age)18 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children under 5 years who are overweight (weight-for-height)20 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 15-49 years) whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2)21 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 15-49 years) who are overweight or obese (BMI ≥25.0 kg/m2)21 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 15-49 years) who have high risk waist-to-hip ratio (≥0.85) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Children age 6-59 months who are anaemic (<11.0 g/dl)22 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl)22 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Pregnant women age 15-49 years who are anaemic (<11.0 g/dl)22 (%),,,False,object
+NFHS5_District_Data,Sheet1,All women age 15-49 years who are anaemic22 (%),,,False,float64
+NFHS5_District_Data,Sheet1,All women age 15-19 years who are anaemic22 (%) ,,,False,float64
+NFHS5_District_Data,Sheet1,Women  age 15 years and above with high (141-160 mg/dl) Blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above wih very high (>160 mg/dl) Blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level or taking medicine to control blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above wih high (141-160 mg/dl) Blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men (age 15 years and above wih  very high (>160 mg/dl) Blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level  or taking medicine to control blood sugar level23 (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above wih Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above wih Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above wih Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above wih Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above wih Moderately or severely elevated blood pressure (Systolic ≥160 mm of Hg and/or Diastolic ≥100 mm of Hg) (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above wih Elevated blood pressure (Systolic ≥140 mm of Hg and/or Diastolic ≥90 mm of Hg) or taking medicine to control blood pressure (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 30-49 years) Ever undergone a screening test for cervical cancer (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 30-49 years) Ever undergone a breast examination for breast cancer (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women (age 30-49 years) Ever undergone an oral cavity examination for oral cancer (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above who use any kind of tobacco (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above who use any kind of tobacco (%),,,False,float64
+NFHS5_District_Data,Sheet1,Women age 15 years and above who consume alcohol (%),,,False,float64
+NFHS5_District_Data,Sheet1,Men age 15 years and above who consume alcohol (%),,,False,float64
+State_SDP,SDP-Curr.,GROSS STATE DOMESTIC PRODUCT AT CURRENT PRICES; BASE YEAR 2011-12,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 1,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 2,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 3,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 4,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 5,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 6,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 7,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 8,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 9,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 10,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 11,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 12,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 13,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 14,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 15,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 16,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 17,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 18,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 19,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 20,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 21,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 22,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 23,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 24,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 25,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 26,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 27,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 28,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 29,,,False,object
+State_SDP,SDP-Curr.,Unnamed: 30,,,False,object
+State_SDP,SDP-Con,GROSS STATE DOMESTIC PRODUCT AT CONSTANT (2011-12) PRICES; BASE YEAR 2011-12,,,False,object
+State_SDP,SDP-Con,Unnamed: 1,,,False,object
+State_SDP,SDP-Con,Unnamed: 2,,,False,object
+State_SDP,SDP-Con,Unnamed: 3,,,False,object
+State_SDP,SDP-Con,Unnamed: 4,,,False,object
+State_SDP,SDP-Con,Unnamed: 5,,,False,object
+State_SDP,SDP-Con,Unnamed: 6,,,False,object
+State_SDP,SDP-Con,Unnamed: 7,,,False,object
+State_SDP,SDP-Con,Unnamed: 8,,,False,object
+State_SDP,SDP-Con,Unnamed: 9,,,False,object
+State_SDP,SDP-Con,Unnamed: 10,,,False,object
+State_SDP,SDP-Con,Unnamed: 11,,,False,object
+State_SDP,SDP-Con,Unnamed: 12,,,False,object
+State_SDP,SDP-Con,Unnamed: 13,,,False,object
+State_SDP,SDP-Con,Unnamed: 14,,,False,object
+State_SDP,SDP-Con,Unnamed: 15,,,False,object
+State_SDP,SDP-Con,Unnamed: 16,,,False,object
+State_SDP,SDP-Con,Unnamed: 17,,,False,object
+State_SDP,SDP-Con,Unnamed: 18,,,False,object
+State_SDP,SDP-Con,Unnamed: 19,,,False,object
+State_SDP,SDP-Con,Unnamed: 20,,,False,object
+State_SDP,SDP-Con,Unnamed: 21,,,False,object
+State_SDP,SDP-Con,Unnamed: 22,,,False,object
+State_SDP,SDP-Con,Unnamed: 23,,,False,object
+State_SDP,SDP-Con,Unnamed: 24,,,False,object
+State_SDP,SDP-Con,Unnamed: 25,,,False,object
+State_SDP,SDP-Con,Unnamed: 26,,,False,object
+State_SDP,SDP-Con,Unnamed: 27,,,False,object
+State_SDP,SDP-Con,Unnamed: 28,,,False,object
+State_SDP,SDP-Con,Unnamed: 29,,,False,object
+State_SDP,SDP-Con,Unnamed: 30,,,False,object
